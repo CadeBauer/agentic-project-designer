@@ -1,0 +1,27 @@
+{
+  "name": "agentic-project-creator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Orchestration spine that turns an intent + workspace into a running, tested, documented codebase.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.10",
+    "@langchain/core": "^0.3.40",
+    "@langchain/langgraph": "^0.2.55"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
